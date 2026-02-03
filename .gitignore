@@ -1,0 +1,61 @@
+# Environment and secrets
+.env
+.env.local
+*.env
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Runtime data (keep dir structure via .gitkeep)
+data/*
+!data/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Database
+*.db
+app/garagebot.db
+data/garagebot.db
+
+# Local config (may contain secrets)
+config.txt
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# YOLO training artifacts (keep best.pt and config in repo)
+app/components/yolo/**/data/
+app/components/yolo/**/runs/
+app/components/yolo/**/test_images/
+app/components/yolo/**/.ipynb_checkpoints/
+app/components/yolo/**/*.ipynb
+app/components/yolo/**/*.onnx
+app/components/yolo/**/*.pb
+app/components/yolo/**/variables/
+app/components/yolo/**/saved_model.pb
+app/components/yolo/**/fingerprint.pb
+
+# Optional: large assets or local screenshots
+# *.png
+# brave_screenshot_*.png

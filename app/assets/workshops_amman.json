@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Top Gear Workshop",
+    "location": "القويسمة",
+    "google_maps": "https://goo.gl/maps/Uu1X3KRmJGEzuU8p6",
+    "phone": "+962795678910",
+    "rating": 4.7,
+    "specialties": [
+      "BMW",
+      "Mercedes"
+    ]
+  },
+  {
+    "name": "Mercedes Center Jordan",
+    "location": "Mecca Street",
+    "google_maps": "https://goo.gl/maps/fD7SGHrknGcJLzPv5",
+    "phone": "+96265666666",
+    "rating": 4.6,
+    "specialties": [
+      "Mercedes"
+    ]
+  },
+  {
+    "name": "Hyundai Service Center",
+    "location": "Al Madinah Street",
+    "google_maps": "https://goo.gl/maps/ftdRDVqFh5shc8cG9",
+    "phone": "+96265555444",
+    "rating": 4.5,
+    "specialties": [
+      "Hyundai",
+      "Kia"
+    ]
+  },
+  {
+    "name": "AutoFix Jordan",
+    "location": "Al Bayader",
+    "google_maps": "https://goo.gl/maps/Sr1qgzQ2ux6frLsZA",
+    "phone": "+962797778888",
+    "rating": 4.2,
+    "specialties": [
+      "Hyundai",
+      "Kia",
+      "Toyota"
+    ]
+  },
+  {
+    "name": "CarTech BMW & German Auto",
+    "location": "Tabarbour",
+    "google_maps": "https://goo.gl/maps/BtJ89zk5syZgtygs5",
+    "phone": "+962798888001",
+    "rating": 4.8,
+    "specialties": [
+      "BMW",
+      "Audi",
+      "Mercedes"
+    ]
+  },
+  {
+    "name": "Elite Garage",
+    "location": "7th Circle",
+    "google_maps": "https://goo.gl/maps/jwzJmMgRtKcU44zA7",
+    "phone": "+962799234567",
+    "rating": 4.3,
+    "specialties": [
+      "Kia",
+      "Hyundai",
+      "General Maintenance"
+    ]
+  },
+  {
+    "name": "Dr. Car - BMW Specialist",
+    "location": "Abdoun",
+    "google_maps": "https://goo.gl/maps/A6fMd6Zu8ZT2",
+    "phone": "+962795432198",
+    "rating": 4.9,
+    "specialties": [
+      "BMW"
+    ]
+  },
+  {
+    "name": "Al Waha Workshop",
+    "location": "Khalda",
+    "google_maps": "https://goo.gl/maps/Zc5QaT7kV5n1Qf7X6",
+    "phone": "+962799876543",
+    "rating": 4.1,
+    "specialties": [
+      "General",
+      "Kia",
+      "Hyundai"
+    ]
+  },
+  {
+    "name": "Prestige Auto Repair",
+    "location": "Tla Al Ali",
+    "google_maps": "https://goo.gl/maps/gEYPkzMSH2p",
+    "phone": "+962799556677",
+    "rating": 4.6,
+    "specialties": [
+      "Mercedes",
+      "BMW",
+      "Hyundai"
+    ]
+  },
+  {
+    "name": "German Car Service",
+    "location": "Jubeiha",
+    "google_maps": "https://goo.gl/maps/9sn7UTvYUtE2",
+    "phone": "+962796667788",
+    "rating": 4.4,
+    "specialties": [
+      "BMW",
+      "Mercedes",
+      "Audi"
+    ]
+  }
+]
